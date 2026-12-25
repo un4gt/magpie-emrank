@@ -1,0 +1,8 @@
+/bin/
+/node_modules/
+*.tgz
+/dist/
+.env
+.env.*
+*.key
+*.pem

@@ -1,0 +1,30 @@
+{
+  "name": "magpie-emrank",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./index.mjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/un4gt/magpie-emrank.git"
+  },
+  "files": [
+    "index.mjs",
+    "bridge.mjs",
+    "bin",
+    "README.md"
+  ],
+  "description": "EMRank OAuth, System One decisions, embeddings and reranking for Magpie",
+  "license": "MIT",
+  "keywords": [
+    "magpie-plugin",
+    "opencode-plugin",
+    "emrank"
+  ],
+  "magpie": {
+    "name": "EMRank",
+    "summary": {
+      "zh": "登录 EMRank，使用决策模型进行路由，通过工具调用向量和重排。",
+      "en": "EMRank decision models for routing, with embedding and rerank tools."
+    }
+  }
+}

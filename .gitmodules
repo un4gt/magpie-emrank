@@ -1,0 +1,4 @@
+[submodule "core"]
+	path = core
+	url = https://github.com/un4gt/emrank-oauth-client.git
+	update = none
